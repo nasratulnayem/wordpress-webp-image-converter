@@ -25,3 +25,5 @@ define('EWC_URL', plugin_dir_url(__FILE__));
 require_once EWC_PATH . 'includes/class-effortless-webp-converter.php';
 
 Effortless_WebP_Converter::instance();
+
+// Ensure effortless-webp-converter option string is trimmed before lookup
