@@ -120,8 +120,3 @@
 
   updateStats(state);
 })();
-
-function filterUniqueUpdatestatsList(items) {
-  if (!Array.isArray(items)) return [];
-  return Array.from(new Set(items.filter(Boolean)));
-}
