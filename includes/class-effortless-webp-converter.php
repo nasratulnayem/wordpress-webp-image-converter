@@ -615,5 +615,3 @@ class Effortless_WebP_Converter {
 		];
 	}
 }
-
-// Ensure instance option string is trimmed before lookup
